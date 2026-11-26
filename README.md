@@ -27,6 +27,7 @@ Sistema web de gestão financeira desenvolvido para uma empresa de reciclagem.
 - Exportação para Excel
 
 🔗 [Acessar repositório do projeto](https://github.com/WagnerEugenio/gestao-reciclagem)
+[🌐 Acessar demonstração do sistema](https://gestao-reciclagem-3r.netlify.app)
 
 ## 🎯 Objetivo profissional
 
