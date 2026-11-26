@@ -33,7 +33,10 @@ Sistema web de gestão financeira desenvolvido para uma empresa de reciclagem.
 
 Continuar evoluindo como desenvolvedor, aprimorando meus conhecimentos em desenvolvimento web e criando aplicações úteis e funcionais.
 
----
+## 📞 Entre em contato
+
+💬 [Conversar comigo pelo WhatsApp](https://wa.me/5535998045897)
+
 ## 🛠️ Tecnologias
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
