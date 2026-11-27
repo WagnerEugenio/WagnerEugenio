@@ -45,3 +45,9 @@ Continuar evoluindo como desenvolvedor, aprimorando meus conhecimentos em desenv
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+
+## 📊 Estatísticas do GitHub
+
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=WagnerEugenio&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br)
+
+![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=WagnerEugenio&layout=compact&theme=tokyonight&locale=pt-br)
